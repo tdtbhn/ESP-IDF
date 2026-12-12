@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -n \"buf_alignment_size\\\\|esp_cache_get_alignment\" \"D:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_driver_ppa/src/ppa_core.c\")",
+      "Read(//d/Espressif/frameworks/esp-idf-v5.5.4/components/esp_driver_ppa/src/**)"
+    ]
+  }
+}

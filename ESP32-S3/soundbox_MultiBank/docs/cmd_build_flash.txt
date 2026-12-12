@@ -1,0 +1,6 @@
+- build : idf.py -DSDKCONFIG_DEFAULTS="presets/sdkconfig.defaults.soundbox_v1_0" build
+- clean : idf.py fullclean             
+- flash : idf.py -p COM26 --baud 921600  flash monitor   
+- erase flash : idf.py -p COM26 erase-flash
+- Dùng target app-flash — chỉ nạp mỗi binary app, bỏ qua bootloader/partition table/SPIFFS:
+        idf.py -p COM29 --baud 921600 app-flash monitor

@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+	<title>Cấu hình WiFi TxInfoTek</title>
+	<style>
+		* {
+			margin: 0;
+			padding: 0;
+			box-sizing: border-box;
+		}
+
+		body {
+			font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+			margin: 0;
+			padding: 20px;
+			background-color: #f5f5f5;
+			min-height: 100vh;
+			display: flex;
+			align-items: center;
+			justify-content: center;
+		}
+
+		.container {
+			width: 90%;
+			max-width: 450px;
+			margin: 0 auto;
+			background: white;
+			padding: 25px;
+			border-radius: 12px;
+			box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+		}
+
+		h1 {
+			text-align: center;
+			color: #333;
+			margin-bottom: 25px;
+			font-size: 1.8rem;
+		}
+
+		.form-group {
+			margin-bottom: 20px;
+		}
+
+		label {
+			display: block;
+			margin-bottom: 8px;
+			color: #555;
+			font-weight: 500;
+		}
+
+		input[type="text"],
+		input[type="password"] {
+			width: 100%;
+			padding: 12px;
+			border: 2px solid #ddd;
+			border-radius: 8px;
+			font-size: 16px;
+			transition: border-color 0.3s;
+		}
+
+		input[type="text"]:focus,
+		input[type="password"]:focus {
+			border-color: #007bff;
+			outline: none;
+		}
+
+		.wifi-list {
+			margin-bottom: 20px;
+			max-height: 200px;
+			overflow-y: auto;
+		}
+
+		.wifi-item {
+			padding: 10px;
+			border: 1px solid #ddd;
+			border-radius: 8px;
+			margin-bottom: 8px;
+			cursor: pointer;
+			display: flex;
+			align-items: center;
+			justify-content: space-between;
+		}
+
+		.wifi-item:hover {
+			background-color: #f8f9fa;
+		}
+
+		.wifi-name {
+			flex-grow: 1;
+		}
+
+		.wifi-signal {
+			margin-left: 10px;
+			color: #666;
+		}
+
+		button {
+			width: 100%;
+			padding: 12px;
+			background-color: #007bff;
+			color: white;
+			border: none;
+			border-radius: 8px;
+			cursor: pointer;
+			font-size: 16px;
+			font-weight: 500;
+			transition: background-color 0.3s;
+		}
+
+		button:hover {
+			background-color: #0056b3;
+		}
+
+		button:disabled {
+			background-color: #ccc;
+			cursor: not-allowed;
+		}
+
+		#status {
+			margin-top: 20px;
+			padding: 12px;
+			border-radius: 8px;
+			text-align: center;
+			font-weight: 500;
+			opacity: 0;
+			transition: opacity 0.3s;
+		}
+
+		#status.show {
+			opacity: 1;
+		}
+
+		.success {
+			background-color: #d4edda;
+			color: #155724;
+		}
+
+		.error {
+			background-color: #f8d7da;
+			color: #721c24;
+		}
+
+		.loading {
+			background-color: #e2e3e5;
+			color: #383d41;
+		}
+
+		.spinner {
+			display: inline-block;
+			width: 20px;
+			height: 20px;
+			border: 3px solid #f3f3f3;
+			border-top: 3px solid #007bff;
+			border-radius: 50%;
+			margin-right: 10px;
+			animation: spin 1s linear infinite;
+		}
+
+		@keyframes spin {
+			0% {
+				transform: rotate(0deg);
+			}
+
+			100% {
+				transform: rotate(360deg);
+			}
+		}
+
+		@media (max-width: 480px) {
+			body {
+				padding: 15px;
+			}
+
+			.container {
+				padding: 20px;
+			}
+
+			h1 {
+				font-size: 1.5rem;
+			}
+
+			input[type="text"],
+			input[type="password"] {
+				font-size: 14px;
+				padding: 10px;
+			}
+		}
+
+		.refresh-btn {
+			background: none;
+			border: none;
+			color: #007bff;
+			cursor: pointer;
+			padding: 5px;
+			margin-bottom: 10px;
+			display: flex;
+			align-items: center;
+			font-size: 14px;
+		}
+
+		.refresh-btn:hover {
+			color: #0056b3;
+			background: none;
+		}
+
+		.refresh-icon {
+			margin-right: 5px;
+		}
+
+		.author {
+			text-align: center;
+			color: #666;
+			margin-bottom: 20px;
+			font-size: 0.9rem;
+		}
+
+		.status-section {
+			margin-bottom: 20px;
+			padding: 15px;
+			background-color: #f8f9fa;
+			border-radius: 8px;
+		}
+
+		.saved-wifi-section {
+			margin-bottom: 20px;
+		}
+
+		.saved-wifi-item {
+			display: flex;
+			justify-content: space-between;
+			align-items: center;
+			padding: 10px;
+			border: 1px solid #ddd;
+			border-radius: 8px;
+			margin-bottom: 8px;
+		}
+
+		.delete-btn {
+			background-color: #dc3545;
+			padding: 5px 10px;
+			font-size: 14px;
+			margin-left: 10px;
+		}
+
+		.delete-btn:hover {
+			background-color: #c82333;
+		}
+
+		.connect-btn {
+			background-color: #28a745;
+			padding: 5px 10px;
+			font-size: 14px;
+		}
+
+		.connect-btn:hover {
+			background-color: #218838;
+		}
+
+		.btn-group {
+			display: flex;
+			gap: 10px;
+		}
+
+		.timeout-info {
+			color: red
+		}
+
+		.msg {
+			position: fixed;
+			height: 100%;
+			width: 100%;
+			left: 0;
+			top: 0;
+			background: rgba(0, 0, 0, .1);
+			z-index: 10
+		}
+
+		.msg.hide {
+			display: none
+		}
+
+		.msg .content,
+		.msg .content-time {
+			position: absolute;
+			top: 50%;
+			left: 50%;
+			padding: 8px 15px;
+			background: rgba(0, 0, 0, .6);
+			color: #fff;
+			width: 80%;
+			max-width: 200px;
+			text-align: center;
+			font-size: 14px;
+			border-radius: 20px;
+			transform: translate(-50%, -50%);
+			-ms-transform: translate(-50%, -50%);
+			-moz-transform: translate(-50%, -50%);
+			-webkit-transform: translate(-50%, -50%);
+			-o-transform: translate(-50%, -50%)
+		}
+	</style>
+</head>
+
+<body id="body-wrap">
+	<div class="container">
+		<h1>Cấu hình WiFi TxInfoTek</h1>
+		<button class="refresh-btn" onclick="scanWiFi()">
+			<span class="refresh-icon">🔄</span> Quét WiFi </button>
+		<div class="wifi-list" id="wifi-list">
+		</div>
+		<form id="wifi-form">
+			<div class="form-group">
+				<label for="ssid">Tên WiFi (SSID):</label>
+				<input type="text" id="ssid" name="ssid" required>
+			</div>
+			<div class="form-group">
+				<label for="password">Mật khẩu WiFi:</label>
+				<input type="password" id="password" name="password">
+			</div>
+			<button type="submit" id="submit-btn">kết nối</button>
+		</form>
+		<div id="status"></div>
+	</div>
+	<script>
+		let isConfiguring = false;
+
+		function showStatus(message, type) {
+			const statusDiv = document.getElementById('status');
+			statusDiv.textContent = message;
+			statusDiv.className = type + ' show';
+		}
+
+		function getSignalStrengthIcon(rssi) {
+			if (rssi >= -50) return '📶';
+			if (rssi >= -60) return '📶';
+			if (rssi >= -70) return '📶';
+			return '📶';
+		}
+
+		async function scanWiFi() {
+			try {
+				const wifiList = document.getElementById('wifi-list');
+				wifiList.innerHTML = '<div style="text-align: center;">Scanning...</div>';
+				const response = await fetch('/getaprecord');
+				if (!response.ok) {
+					throw new Error(`HTTP error! status: ${response.status}`);
+				}
+				const data = await response.json();
+				console.log('Received data:', data);
+				if (data.status === 'error') {
+					showStatus(data.message || 'Scan Failed', 'error');
+					return;
+				}
+				wifiList.innerHTML = '';
+				if (!data.aplist || data.aplist.length === 0) {
+					wifiList.innerHTML = '<div style="text-align: center;">No WiFi network found</div>';
+					return;
+				}
+
+				data.aplist
+					.filter(network => network.ssid)
+					.sort((a, b) => b.rssi - a.rssi)
+					.forEach(network => {
+						const div = document.createElement('div');
+						div.className = 'wifi-item';
+						div.innerHTML = `
+							<span class="wifi-name">${network.ssid}</span>
+							<span class="wifi-signal">${getSignalStrengthIcon(network.rssi)} (${network.rssi}dBm)</span>`;
+						div.onclick = () => {
+							document.getElementById('ssid').value = network.ssid;
+							document.getElementById('password').focus();
+						};
+						wifiList.appendChild(div);
+					});
+			} catch (error) {
+				console.error('Lỗi quét:', error);
+				showStatus(`Quét WiFi không thành công: ${error.message}`, 'error');
+				wifiList.innerHTML = '<div style="text-align: center; color: red;">Quét không thành công</div>';
+			}
+		}
+
+		document.getElementById('wifi-form').addEventListener('submit', async function (e) {
+			e.preventDefault();
+			if (isConfiguring) return;
+
+			const submitBtn = document.getElementById('submit-btn');
+			const formData = new FormData(this);
+			const data = {
+				ssid_len: formData.get('ssid').length,
+				ssid: formData.get('ssid'),
+				password_len: formData.get('password').length,
+				password: formData.get('password')
+			};
+
+			try {
+				isConfiguring = true;
+				submitBtn.disabled = true;
+				showStatus('Cấu hình WiFi...', 'đang tải');
+				const response = await fetch('/setstainfo', {
+					method: 'POST',
+					headers: {
+						'Content-Type': 'application/json',
+					},
+					body: JSON.stringify(data)
+				});
+
+				if (response.ok) {
+					showStatus('Vui lòng ch�?thiết b�?phản hồi thông báo cấu hình, nếu không thành công hãy th�?lại!', 'đang tải');
+
+					setTimeout(() => {
+						let pollCount = 0;
+						const maxPollCount = 18;
+
+						const poller = setInterval(async () => {
+							try {
+								const statusResponse = await fetch('/getstainfo');
+								const statusData = await statusResponse.json();
+
+								if (statusData.state === 1 || statusData.state === 2) {
+									clearInterval(poller);
+									clearTimeout(timeoutHandler);
+									if (statusData.state === 1) {
+										showTimeout();
+									}
+								}
+
+								if (++pollCount >= maxPollCount) {
+									clearInterval(poller);
+									showStatus('Thao tác quá thời gian, vui lòng th�?lại!', 'lỗi');
+								}
+							} catch (error) {
+								clearInterval(poller);
+								console.error('Lỗi cập nhật trạng thái:', error);
+							}
+						}, 2e3);
+
+						const timeoutHandler = setTimeout(() => {
+							clearInterval(poller);
+							showStatus('Thao tác quá thời gian, vui lòng th�?lại!', 'lỗi');
+						}, 36e3);
+
+					}, 3e3);
+
+				} else {
+					throw new Error('Cấu hình không thành công');
+				}
+			} catch (error) {
+				showStatus('Cấu hình không thành công�? + error.message, 'lỗi');
+			} finally {
+				isConfiguring = false;
+				submitBtn.disabled = false;
+			}
+		});
+
+		function showTimeout() {
+			var e = document.getElementById("body-wrap"),
+				t = document.createElement("div");
+			t.innerHTML = '<div id="timeoutId" class="content-time">Kết nối thành công. Trang này s�?đóng trong vòng <span id="timeout-info" class="timeout-info">5</span>  giây</div>', t.setAttribute("class", "msg"), e.appendChild(t);
+			var i = 5,
+				n = setInterval(function() {
+					i--, document.getElementById("timeout-info").innerText = i, i < 0 && (e.removeChild(t), closeWindow(), clearInterval(n))
+				}, 1e3)
+		}
+
+		function closeWindow() {
+			window.location.href = 'about:blank';
+			setTimeout(() => {
+				try {
+					window.close();
+				} catch (e) {
+					document.body.innerHTML = '';
+				}
+			}, 100);
+		}
+
+		window.addEventListener('load', scanWiFi);
+	</script>
+</body>
+
+</html>

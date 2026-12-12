@@ -1,0 +1,15 @@
+# ===== ESP-IDF build output =====
+build/
+**/build/
+
+# ===== Components downloaded by IDF Component Manager =====
+managed_components/
+**/managed_components/
+
+# ===== Old sdkconfig backup =====
+sdkconfig.old
+**/sdkconfig.old
+
+# ===== VS Code settings =====
+.vscode/
+**/.vscode/

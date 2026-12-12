@@ -1,0 +1,6 @@
+idf_component_register(
+    SRCS 
+        "tflite_learn_*.cpp"
+        "trained_model_ops_define.h"
+    INCLUDE_DIRS "."
+)

@@ -1,0 +1,31 @@
+# Preset for custom Soundbox V1.0
+CONFIG_IDF_TARGET="esp32s3"
+# Select custom audio board and enable our Soundbox v1.0 board
+CONFIG_AUDIO_BOARD_CUSTOM=y
+CONFIG_SOUNDBOX_V1_0_BOARD=y
+# Bootloader: force ROM download when KEY low and VBUS present
+CONFIG_BOOTLOADER_FORCE_DOWNLOAD_ON_KEY_AND_VBUS=y
+# Adjust below to your hardware wiring:
+# IO1 (key) held low to request download
+CONFIG_BOOTLOADER_NUM_PIN_FORCE_DOWNLOAD_KEY=1
+# VBUS detect GPIO (e.g., from USB-C VBUS sense divider), high when USB plugged
+CONFIG_BOOTLOADER_NUM_PIN_VBUS_DETECT=2
+# Wi-Fi defaults
+CONFIG_WIFI_SSID="CIS_GUEST"
+CONFIG_WIFI_PASSWORD="welcome1"
+# Filesystem
+CONFIG_SPIFFS_USE_MAGIC=y
+CONFIG_SPIFFS_OBJ_NAME_LEN=48
+
+# Serial flasher (board has 8MB flash)
+# CONFIG_ESPTOOLPY_FLASHSIZE_2MB is not set
+CONFIG_ESPTOOLPY_FLASHSIZE_8MB=y
+CONFIG_ESPTOOLPY_FLASHSIZE="8MB"
+
+# Power management & automatic light sleep
+CONFIG_PM_ENABLE=y
+CONFIG_FREERTOS_USE_TICKLESS_IDLE=y
+CONFIG_FREERTOS_IDLE_TIME_BEFORE_SLEEP=3
+
+# AP Web portal (index.html v1.4 dung WebSocket /ws)
+CONFIG_HTTPD_WS_SUPPORT=y

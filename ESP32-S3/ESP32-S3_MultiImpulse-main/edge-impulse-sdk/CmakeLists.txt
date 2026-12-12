@@ -1,0 +1,19 @@
+file(STRINGS "${CMAKE_CURRENT_LIST_DIR}/sources.txt" EI_SOURCES)
+
+set(EI_FILTERED_SOURCES "")
+foreach(src ${EI_SOURCES})
+    if(src MATCHES "\\.(c|cpp)$")
+        list(APPEND EI_FILTERED_SOURCES "${CMAKE_CURRENT_LIST_DIR}/${src}")
+    endif()
+endforeach()
+
+idf_component_register(
+    SRCS ${EI_FILTERED_SOURCES}
+    INCLUDE_DIRS 
+        "."
+        "classifier"
+        "dsp"
+        "porting"
+        "tensorflow"
+        "third_party"
+)

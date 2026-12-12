@@ -1,0 +1,5 @@
+idf_component_register(
+    SRCS 
+        "tflite_learn_756399_11.cpp"
+    INCLUDE_DIRS "."
+)

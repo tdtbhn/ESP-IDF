@@ -1,0 +1,6 @@
+## IDF Component Manager Manifest File
+dependencies:
+  idf: ">=5.3"
+  # LCD + touch driver cho AXS15231B (JC3248W535, QSPI 320x480)
+  espressif/esp_lcd_axs15231b: "^2.1.1"
+  lvgl/lvgl: "~9.3.0"

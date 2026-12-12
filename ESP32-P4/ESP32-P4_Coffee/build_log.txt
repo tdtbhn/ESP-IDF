@@ -1,0 +1,369 @@
+﻿Executing action: all (aliases: build)
+Running ninja in directory D:\Work_Space\ESP_IDF\ESP32-P4\ESP32-P4_Coffee\build
+Executing "ninja all"...
+[1/1719] Generating project_elf_src_esp32p4.c
+
+[2/1719] Creating directories for 'opencv_proj'
+
+[3/1719] Generating D:/Work_Space/ESP_IDF/ESP32-P4/ESP32-P4_Coffee/build/esp-idf/esp_system/ld/memory.ld linker script...
+
+[4/1719] Generating D:/Work_Space/ESP_IDF/ESP32-P4/ESP32-P4_Coffee/build/esp-idf/esp_system/ld/sections.ld.in linker script...
+
+[5/1719] No download step for 'opencv_proj'
+
+[6/1719] Generating ../../partition_table/partition-table.bin
+
+Partition table binary generated. Contents:
+
+*******************************************************************************
+
+# ESP-IDF Partition Table
+
+
+# Name, Type, SubType, Offset, Size, Flags
+
+
+nvs,data,nvs,0x9000,20K,
+
+
+phy_init,data,phy,0xe000,4K,
+
+
+factory,app,factory,0x10000,8M,
+
+
+storage,data,fat,0x810000,500K,
+
+
+*******************************************************************************
+
+[7/1719] Building C object esp-idf/esp_http_server/CMakeFiles/__idf_esp_http_server.dir/src/httpd_uri.c.obj
+
+[8/1719] Building C object esp-idf/esp_http_server/CMakeFiles/__idf_esp_http_server.dir/src/httpd_parse.c.obj
+
+[9/1719] Building C object esp-idf/esp_http_server/CMakeFiles/__idf_esp_http_server.dir/src/httpd_sess.c.obj
+
+[10/1719] Building C object esp-idf/esp_http_server/CMakeFiles/__idf_esp_http_server.dir/src/util/ctrl_sock.c.obj
+
+[11/1719] Building C object esp-idf/esp_http_client/CMakeFiles/__idf_esp_http_client.dir/lib/http_auth.c.obj
+
+[12/1719] Building C object esp-idf/esp_http_server/CMakeFiles/__idf_esp_http_server.dir/src/httpd_main.c.obj
+
+[13/1719] Building C object esp-idf/esp_http_server/CMakeFiles/__idf_esp_http_server.dir/src/httpd_txrx.c.obj
+
+[14/1719] Building C object esp-idf/esp_https_ota/CMakeFiles/__idf_esp_https_ota.dir/src/esp_https_ota.c.obj
+
+[15/1719] Building C object esp-idf/esp_http_server/CMakeFiles/__idf_esp_http_server.dir/src/httpd_ws.c.obj
+
+[16/1719] Building C object esp-idf/esp_http_client/CMakeFiles/__idf_esp_http_client.dir/lib/http_utils.c.obj
+
+[17/1719] Building C object esp-idf/esp_http_client/CMakeFiles/__idf_esp_http_client.dir/lib/http_header.c.obj
+
+[18/1719] Linking C static library esp-idf\esp_https_ota\libesp_https_ota.a
+
+[19/1719] Building C object esp-idf/tcp_transport/CMakeFiles/__idf_tcp_transport.dir/transport_socks_proxy.c.obj
+
+[20/1719] Linking C static library esp-idf\esp_http_server\libesp_http_server.a
+
+[21/1719] Building C object esp-idf/tcp_transport/CMakeFiles/__idf_tcp_transport.dir/transport.c.obj
+
+[22/1719] Building C object esp-idf/esp_http_client/CMakeFiles/__idf_esp_http_client.dir/esp_http_client.c.obj
+
+[23/1719] Building C object esp-idf/tcp_transport/CMakeFiles/__idf_tcp_transport.dir/transport_ssl.c.obj
+
+[24/1719] Building C object esp-idf/tcp_transport/CMakeFiles/__idf_tcp_transport.dir/transport_internal.c.obj
+
+[25/1719] Building C object esp-idf/esp_adc/CMakeFiles/__idf_esp_adc.dir/adc_oneshot.c.obj
+
+[26/1719] Building C object esp-idf/esp_adc/CMakeFiles/__idf_esp_adc.dir/adc_cali.c.obj
+
+[27/1719] Linking C static library esp-idf\esp_http_client\libesp_http_client.a
+
+[28/1719] Building C object esp-idf/tcp_transport/CMakeFiles/__idf_tcp_transport.dir/transport_ws.c.obj
+
+[29/1719] Building C object esp-idf/esp_adc/CMakeFiles/__idf_esp_adc.dir/adc_common.c.obj
+
+[30/1719] Building C object esp-idf/esp_adc/CMakeFiles/__idf_esp_adc.dir/adc_cali_curve_fitting.c.obj
+
+[31/1719] Building C object esp-idf/esp_adc/CMakeFiles/__idf_esp_adc.dir/deprecated/esp_adc_cal_common_legacy.c.obj
+
+[32/1719] Linking C static library esp-idf\tcp_transport\libtcp_transport.a
+
+[33/1719] Building C object esp-idf/esp_adc/CMakeFiles/__idf_esp_adc.dir/esp32p4/curve_fitting_coefficients.c.obj
+
+[34/1719] Building C object esp-idf/esp-tls/CMakeFiles/__idf_esp-tls.dir/esp_tls_platform_port.c.obj
+
+[35/1719] Building C object esp-idf/esp-tls/CMakeFiles/__idf_esp-tls.dir/esp-tls-crypto/esp_tls_crypto.c.obj
+
+[36/1719] Building C object esp-idf/esp_adc/CMakeFiles/__idf_esp_adc.dir/gdma/adc_dma.c.obj
+
+[37/1719] Building C object esp-idf/esp-tls/CMakeFiles/__idf_esp-tls.dir/esp_tls_error_capture.c.obj
+
+[38/1719] Building C object esp-idf/esp_adc/CMakeFiles/__idf_esp_adc.dir/adc_continuous.c.obj
+
+[39/1719] Building C object esp-idf/driver/CMakeFiles/__idf_driver.dir/deprecated/adc_legacy.c.obj
+
+[40/1719] Building C object esp-idf/driver/CMakeFiles/__idf_driver.dir/deprecated/adc_dma_legacy.c.obj
+
+[41/1719] Building C object esp-idf/esp-tls/CMakeFiles/__idf_esp-tls.dir/esp_tls.c.obj
+
+[42/1719] Linking C static library esp-idf\esp_adc\libesp_adc.a
+
+[43/1719] Building C object esp-idf/http_parser/CMakeFiles/__idf_http_parser.dir/http_parser.c.obj
+
+[44/1719] Building C object esp-idf/driver/CMakeFiles/__idf_driver.dir/deprecated/timer_legacy.c.obj
+
+[45/1719] Building C object esp-idf/esp-tls/CMakeFiles/__idf_esp-tls.dir/esp_tls_mbedtls.c.obj
+
+[46/1719] Linking C static library esp-idf\esp-tls\libesp-tls.a
+
+[47/1719] Building C object esp-idf/driver/CMakeFiles/__idf_driver.dir/i2c/i2c.c.obj
+
+[48/1719] Building C object esp-idf/driver/CMakeFiles/__idf_driver.dir/deprecated/sigma_delta_legacy.c.obj
+
+[49/1719] Linking C static library esp-idf\http_parser\libhttp_parser.a
+
+[50/1719] Building C object esp-idf/driver/CMakeFiles/__idf_driver.dir/deprecated/rtc_temperature_legacy.c.obj
+
+[51/1719] Building C object esp-idf/esp_driver_twai/CMakeFiles/__idf_esp_driver_twai.dir/esp_twai.c.obj
+
+[52/1719] Building C object esp-idf/driver/CMakeFiles/__idf_driver.dir/deprecated/pcnt_legacy.c.obj
+
+[53/1719] Building C object esp-idf/driver/CMakeFiles/__idf_driver.dir/deprecated/mcpwm_legacy.c.obj
+
+[54/1719] Building C object esp-idf/driver/CMakeFiles/__idf_driver.dir/twai/twai.c.obj
+
+[55/1719] Building C object esp-idf/driver/CMakeFiles/__idf_driver.dir/deprecated/i2s_legacy.c.obj
+
+[56/1719] Building C object esp-idf/driver/CMakeFiles/__idf_driver.dir/deprecated/rmt_legacy.c.obj
+
+[57/1719] Building C object esp-idf/esp_driver_parlio/CMakeFiles/__idf_esp_driver_parlio.dir/src/parlio_common.c.obj
+
+[58/1719] Building C object esp-idf/esp_driver_twai/CMakeFiles/__idf_esp_driver_twai.dir/esp_twai_onchip.c.obj
+
+[59/1719] Building C object esp-idf/esp_driver_parlio/CMakeFiles/__idf_esp_driver_parlio.dir/src/parlio_bitscrambler.c.obj
+
+[60/1719] Linking C static library esp-idf\driver\libdriver.a
+
+[61/1719] Building C object esp-idf/esp_driver_parlio/CMakeFiles/__idf_esp_driver_parlio.dir/src/parlio_tx.c.obj
+
+[62/1719] Building C object esp-idf/esp_driver_parlio/CMakeFiles/__idf_esp_driver_parlio.dir/src/parlio_rx.c.obj
+
+[63/1719] Linking C static library esp-idf\esp_driver_twai\libesp_driver_twai.a
+
+[64/1719] Building C object esp-idf/esp_driver_i2c/CMakeFiles/__idf_esp_driver_i2c.dir/i2c_slave.c.obj
+
+[65/1719] Building C object esp-idf/esp_driver_i2c/CMakeFiles/__idf_esp_driver_i2c.dir/i2c_common.c.obj
+
+[66/1719] Linking C static library esp-idf\esp_driver_parlio\libesp_driver_parlio.a
+
+[67/1719] Building C object esp-idf/esp_driver_tsens/CMakeFiles/__idf_esp_driver_tsens.dir/src/temperature_sensor_etm.c.obj
+
+[68/1719] Building C object esp-idf/esp_driver_i2c/CMakeFiles/__idf_esp_driver_i2c.dir/i2c_master.c.obj
+
+[69/1719] Building C object esp-idf/esp_driver_rmt/CMakeFiles/__idf_esp_driver_rmt.dir/src/rmt_common.c.obj
+
+[70/1719] Building C object esp-idf/esp_driver_ledc/CMakeFiles/__idf_esp_driver_ledc.dir/src/ledc.c.obj
+
+[71/1719] Building C object esp-idf/esp_driver_sdm/CMakeFiles/__idf_esp_driver_sdm.dir/src/sdm.c.obj
+
+[72/1719] Building C object esp-idf/esp_driver_tsens/CMakeFiles/__idf_esp_driver_tsens.dir/src/temperature_sensor.c.obj
+
+[73/1719] Linking C static library esp-idf\esp_driver_ledc\libesp_driver_ledc.a
+
+[74/1719] Building C object esp-idf/esp_driver_rmt/CMakeFiles/__idf_esp_driver_rmt.dir/src/rmt_encoder.c.obj
+
+[75/1719] Building C object esp-idf/esp_driver_rmt/CMakeFiles/__idf_esp_driver_rmt.dir/src/rmt_encoder_bytes.c.obj
+
+[76/1719] Building C object esp-idf/esp_driver_rmt/CMakeFiles/__idf_esp_driver_rmt.dir/src/rmt_encoder_copy.c.obj
+
+[77/1719] Linking C static library esp-idf\esp_driver_i2c\libesp_driver_i2c.a
+
+[78/1719] Building C object esp-idf/esp_driver_bitscrambler/CMakeFiles/__idf_esp_driver_bitscrambler.dir/src/bitscrambler.c.obj
+
+[79/1719] Building C object esp-idf/esp_driver_rmt/CMakeFiles/__idf_esp_driver_rmt.dir/src/rmt_encoder_simple.c.obj
+
+[80/1719] Building C object esp-idf/esp_driver_bitscrambler/CMakeFiles/__idf_esp_driver_bitscrambler.dir/src/bitscrambler_esp32p4.c.obj
+
+[81/1719] Building C object esp-idf/esp_driver_rmt/CMakeFiles/__idf_esp_driver_rmt.dir/src/rmt_encoder_bs.c.obj
+
+[82/1719] Building C object esp-idf/esp_driver_rmt/CMakeFiles/__idf_esp_driver_rmt.dir/src/rmt_rx.c.obj
+
+[83/1719] Building C object esp-idf/esp_driver_bitscrambler/CMakeFiles/__idf_esp_driver_bitscrambler.dir/src/bitscrambler_loopback.c.obj
+
+[84/1719] Linking C static library esp-idf\esp_driver_sdm\libesp_driver_sdm.a
+
+[85/1719] Building C object esp-idf/esp_driver_sdspi/CMakeFiles/__idf_esp_driver_sdspi.dir/src/sdspi_crc.c.obj
+
+[86/1719] Building C object esp-idf/esp_driver_rmt/CMakeFiles/__idf_esp_driver_rmt.dir/src/rmt_tx.c.obj
+
+[87/1719] Linking C static library esp-idf\esp_driver_tsens\libesp_driver_tsens.a
+
+[88/1719] Building C object esp-idf/esp_driver_sdspi/CMakeFiles/__idf_esp_driver_sdspi.dir/src/sdspi_transaction.c.obj
+
+[89/1719] Linking C static library esp-idf\esp_driver_rmt\libesp_driver_rmt.a
+
+[90/1719] Building C object esp-idf/esp_driver_sdspi/CMakeFiles/__idf_esp_driver_sdspi.dir/src/sdspi_host.c.obj
+
+[91/1719] Building C object esp-idf/sdmmc/CMakeFiles/__idf_sdmmc.dir/sdmmc_init.c.obj
+
+[92/1719] Building C object esp-idf/esp_driver_sdmmc/CMakeFiles/__idf_esp_driver_sdmmc.dir/src/sdmmc_transaction.c.obj
+
+[93/1719] Building C object esp-idf/sdmmc/CMakeFiles/__idf_sdmmc.dir/sdmmc_cmd.c.obj
+
+[94/1719] Building C object esp-idf/sdmmc/CMakeFiles/__idf_sdmmc.dir/sdmmc_common.c.obj
+
+[95/1719] Linking C static library esp-idf\esp_driver_bitscrambler\libesp_driver_bitscrambler.a
+
+[96/1719] Building C object esp-idf/sdmmc/CMakeFiles/__idf_sdmmc.dir/sdmmc_io.c.obj
+
+[97/1719] Building C object esp-idf/sdmmc/CMakeFiles/__idf_sdmmc.dir/sdmmc_mmc.c.obj
+
+[98/1719] Building C object esp-idf/esp_driver_sdmmc/CMakeFiles/__idf_esp_driver_sdmmc.dir/src/sdmmc_host.c.obj
+
+[99/1719] Building C object esp-idf/sdmmc/CMakeFiles/__idf_sdmmc.dir/sd_pwr_ctrl/sd_pwr_ctrl.c.obj
+
+[100/1719] Linking C static library esp-idf\esp_driver_sdspi\libesp_driver_sdspi.a
+
+[101/1719] Building C object esp-idf/sdmmc/CMakeFiles/__idf_sdmmc.dir/sd_pwr_ctrl/sd_pwr_ctrl_by_on_chip_ldo.c.obj
+
+[102/1719] Linking C static library esp-idf\esp_driver_sdmmc\libesp_driver_sdmmc.a
+
+[103/1719] Building C object esp-idf/sdmmc/CMakeFiles/__idf_sdmmc.dir/sdmmc_sd.c.obj
+
+[104/1719] Building C object esp-idf/esp_driver_i2s/CMakeFiles/__idf_esp_driver_i2s.dir/i2s_std.c.obj
+
+[105/1719] Building C object esp-idf/esp_driver_i2s/CMakeFiles/__idf_esp_driver_i2s.dir/i2s_pdm.c.obj
+
+[106/1719] Building C object esp-idf/esp_driver_i2s/CMakeFiles/__idf_esp_driver_i2s.dir/i2s_etm.c.obj
+
+[107/1719] Building C object esp-idf/esp_driver_i2s/CMakeFiles/__idf_esp_driver_i2s.dir/i2s_platform.c.obj
+
+[108/1719] Building C object esp-idf/esp_driver_i2s/CMakeFiles/__idf_esp_driver_i2s.dir/i2s_tdm.c.obj
+
+[109/1719] Building C object esp-idf/esp_driver_i2s/CMakeFiles/__idf_esp_driver_i2s.dir/i2s_common.c.obj
+
+[110/1719] Building C object esp-idf/esp_driver_i2s/CMakeFiles/__idf_esp_driver_i2s.dir/lp_i2s.c.obj
+
+[111/1719] Linking C static library esp-idf\sdmmc\libsdmmc.a
+
+[112/1719] Building C object esp-idf/esp_driver_i2s/CMakeFiles/__idf_esp_driver_i2s.dir/lp_i2s_std.c.obj
+
+[113/1719] Building C object esp-idf/esp_driver_i2s/CMakeFiles/__idf_esp_driver_i2s.dir/lp_i2s_pdm.c.obj
+
+[114/1719] Building C object esp-idf/esp_driver_i2s/CMakeFiles/__idf_esp_driver_i2s.dir/lp_i2s_vad.c.obj
+
+[115/1719] Building C object esp-idf/esp_driver_ana_cmpr/CMakeFiles/__idf_esp_driver_ana_cmpr.dir/ana_cmpr_etm.c.obj
+
+[116/1719] Building C object esp-idf/esp_driver_ana_cmpr/CMakeFiles/__idf_esp_driver_ana_cmpr.dir/ana_cmpr.c.obj
+
+[117/1719] Linking C static library esp-idf\esp_driver_i2s\libesp_driver_i2s.a
+
+[118/1719] Building C object esp-idf/esp_driver_mcpwm/CMakeFiles/__idf_esp_driver_mcpwm.dir/src/mcpwm_cmpr.c.obj
+
+[119/1719] Building C object esp-idf/esp_driver_mcpwm/CMakeFiles/__idf_esp_driver_mcpwm.dir/src/mcpwm_cap.c.obj
+
+[120/1719] Building C object esp-idf/esp_driver_mcpwm/CMakeFiles/__idf_esp_driver_mcpwm.dir/src/mcpwm_com.c.obj
+
+[121/1719] Building C object esp-idf/esp_driver_mcpwm/CMakeFiles/__idf_esp_driver_mcpwm.dir/src/mcpwm_fault.c.obj
+
+[122/1719] Linking C static library esp-idf\esp_driver_ana_cmpr\libesp_driver_ana_cmpr.a
+
+[123/1719] Building C object esp-idf/esp_driver_mcpwm/CMakeFiles/__idf_esp_driver_mcpwm.dir/src/mcpwm_oper.c.obj
+
+[124/1719] Building C object esp-idf/esp_driver_mcpwm/CMakeFiles/__idf_esp_driver_mcpwm.dir/src/mcpwm_gen.c.obj
+
+[125/1719] Building C object esp-idf/esp_driver_mcpwm/CMakeFiles/__idf_esp_driver_mcpwm.dir/src/mcpwm_sync.c.obj
+
+[126/1719] Building C object esp-idf/esp_driver_mcpwm/CMakeFiles/__idf_esp_driver_mcpwm.dir/src/mcpwm_timer.c.obj
+
+[127/1719] Building C object esp-idf/esp_driver_mcpwm/CMakeFiles/__idf_esp_driver_mcpwm.dir/src/mcpwm_etm.c.obj
+
+[128/1719] Building C object esp-idf/esp_gdbstub/CMakeFiles/__idf_esp_gdbstub.dir/src/gdbstub_transport.c.obj
+
+[129/1719] Building C object esp-idf/esp_gdbstub/CMakeFiles/__idf_esp_gdbstub.dir/src/packet.c.obj
+
+[130/1719] Building C object esp-idf/esp_gdbstub/CMakeFiles/__idf_esp_gdbstub.dir/src/port/riscv/rv_decode.c.obj
+
+[131/1719] Building C object esp-idf/esp_gdbstub/CMakeFiles/__idf_esp_gdbstub.dir/src/port/riscv/gdbstub_riscv.c.obj
+
+[132/1719] Linking C static library esp-idf\esp_driver_mcpwm\libesp_driver_mcpwm.a
+
+[133/1719] Building C object esp-idf/esp_driver_pcnt/CMakeFiles/__idf_esp_driver_pcnt.dir/src/pulse_cnt.c.obj
+
+[134/1719] Building C object esp-idf/esp_gdbstub/CMakeFiles/__idf_esp_gdbstub.dir/src/gdbstub.c.obj
+
+[135/1719] Linking C static library esp-idf\esp_driver_pcnt\libesp_driver_pcnt.a
+
+[136/1719] Building C object esp-idf/esp_driver_spi/CMakeFiles/__idf_esp_driver_spi.dir/src/gpspi/spi_common.c.obj
+
+[137/1719] Building C object esp-idf/esp_wifi/CMakeFiles/__idf_esp_wifi.dir/src/wifi_default_ap.c.obj
+
+[138/1719] Linking C static library esp-idf\esp_gdbstub\libesp_gdbstub.a
+
+[139/1719] Building C object esp-idf/esp_driver_spi/CMakeFiles/__idf_esp_driver_spi.dir/src/gpspi/spi_master.c.obj
+
+[140/1719] Building C object esp-idf/esp_driver_spi/CMakeFiles/__idf_esp_driver_spi.dir/src/gpspi/spi_slave.c.obj
+
+[141/1719] Building C object esp-idf/esp_wifi/CMakeFiles/__idf_esp_wifi.dir/src/wifi_netif.c.obj
+
+[142/1719] Building C object esp-idf/esp_wifi/CMakeFiles/__idf_esp_wifi.dir/src/wifi_default.c.obj
+
+[143/1719] Building C object esp-idf/esp_driver_spi/CMakeFiles/__idf_esp_driver_spi.dir/src/gpspi/spi_slave_hd.c.obj
+
+[144/1719] Linking C static library esp-idf\esp_driver_spi\libesp_driver_spi.a
+
+[145/1719] Building CXX object esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_partition.cpp.obj
+
+[146/1719] Building CXX object esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_partition_lookup.cpp.obj
+
+FAILED: esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_partition_lookup.cpp.obj 
+
+ccache D:\Espressif\tools\riscv32-esp-elf\esp-14.2.0_20260121\riscv32-esp-elf\bin\riscv32-esp-elf-g++.exe -DESP_PLATFORM -DIDF_VER=\"v5.5.4\" -DMBEDTLS_CONFIG_FILE=\"mbedtls/esp_config.h\" -DSOC_MMU_PAGE_SIZE=CONFIG_MMU_PAGE_SIZE -DSOC_XTAL_FREQ_MHZ=CONFIG_XTAL_FREQ -D_GLIBCXX_HAVE_POSIX_SEMAPHORE -D_GLIBCXX_USE_POSIX_SEMAPHORE -D_GNU_SOURCE -D_POSIX_READER_WRITER_LOCKS -ID:/Work_Space/ESP_IDF/ESP32-P4/ESP32-P4_Coffee/build/config -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/nvs_flash/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/nvs_flash/private_include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/newlib/platform_include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/config/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/config/include/freertos -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/config/riscv/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/FreeRTOS-Kernel/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/FreeRTOS-Kernel/portable/riscv/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/FreeRTOS-Kernel/portable/riscv/include/freertos -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/esp_additions/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/include/soc -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/include/soc/esp32p4 -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/dma/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/ldo/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/debug_probe/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/mspi_timing_tuning/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/mspi_timing_tuning/tuning_scheme_impl/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/power_supply/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/port/esp32p4/. -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/port/esp32p4/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/port/esp32p4/private_include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/mspi_timing_tuning/port/esp32p4/. -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/heap/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/heap/tlsf -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/log/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/soc/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/soc/esp32p4 -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/soc/esp32p4/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/soc/esp32p4/register/hw_ver1 -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/hal/platform_port/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/hal/esp32p4/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/hal/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_rom/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_rom/esp32p4/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_rom/esp32p4/include/esp32p4 -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_rom/esp32p4 -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_common/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_system/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_system/port/soc -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_system/port/include/riscv -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_system/port/include/private -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/riscv/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_timer/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/include/apps -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/include/apps/sntp -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/lwip/src/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/port/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/port/freertos/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/port/esp32xx/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/port/esp32xx/include/arch -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/port/esp32xx/include/sys -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_partition/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/spi_flash/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/port/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/mbedtls/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/mbedtls/library -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/esp_crt_bundle/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/mbedtls/3rdparty/everest/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/mbedtls/3rdparty/p256-m -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/mbedtls/3rdparty/p256-m/p256-m @"D:/Work_Space/ESP_IDF/ESP32-P4/ESP32-P4_Coffee/build/toolchain/cxxflags" -fdiagnostics-color=always -ffunction-sections -fdata-sections -Wall -Werror=all -Wno-error=unused-function -Wno-error=unused-variable -Wno-error=unused-but-set-variable -Wno-error=deprecated-declarations -Wextra -Wno-error=extra -Wno-unused-parameter -Wno-sign-compare -Wno-enum-conversion -gdwarf-4 -ggdb -O2 -fmacro-prefix-map=D:/Work_Space/ESP_IDF/ESP32-P4/ESP32-P4_Coffee=. -fmacro-prefix-map=D:/Espressif/frameworks/esp-idf-v5.5.4=/IDF -fstrict-volatile-bitfields -fno-jump-tables -fno-tree-switch-conversion -std=gnu++2b -fexceptions -fuse-cxa-atexit -MD -MT esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_partition_lookup.cpp.obj -MF esp-idf\nvs_flash\CMakeFiles\__idf_nvs_flash.dir\src\nvs_partition_lookup.cpp.obj.d -o esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_partition_lookup.cpp.obj -c D:/Espressif/frameworks/esp-idf-v5.5.4/components/nvs_flash/src/nvs_partition_lookup.cpp
+
+[147/1719] Building CXX object esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_item_hash_list.cpp.obj
+
+FAILED: esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_item_hash_list.cpp.obj 
+
+ccache D:\Espressif\tools\riscv32-esp-elf\esp-14.2.0_20260121\riscv32-esp-elf\bin\riscv32-esp-elf-g++.exe -DESP_PLATFORM -DIDF_VER=\"v5.5.4\" -DMBEDTLS_CONFIG_FILE=\"mbedtls/esp_config.h\" -DSOC_MMU_PAGE_SIZE=CONFIG_MMU_PAGE_SIZE -DSOC_XTAL_FREQ_MHZ=CONFIG_XTAL_FREQ -D_GLIBCXX_HAVE_POSIX_SEMAPHORE -D_GLIBCXX_USE_POSIX_SEMAPHORE -D_GNU_SOURCE -D_POSIX_READER_WRITER_LOCKS -ID:/Work_Space/ESP_IDF/ESP32-P4/ESP32-P4_Coffee/build/config -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/nvs_flash/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/nvs_flash/private_include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/newlib/platform_include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/config/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/config/include/freertos -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/config/riscv/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/FreeRTOS-Kernel/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/FreeRTOS-Kernel/portable/riscv/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/FreeRTOS-Kernel/portable/riscv/include/freertos -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/esp_additions/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/include/soc -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/include/soc/esp32p4 -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/dma/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/ldo/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/debug_probe/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/mspi_timing_tuning/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/mspi_timing_tuning/tuning_scheme_impl/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/power_supply/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/port/esp32p4/. -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/port/esp32p4/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/port/esp32p4/private_include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/mspi_timing_tuning/port/esp32p4/. -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/heap/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/heap/tlsf -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/log/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/soc/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/soc/esp32p4 -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/soc/esp32p4/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/soc/esp32p4/register/hw_ver1 -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/hal/platform_port/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/hal/esp32p4/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/hal/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_rom/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_rom/esp32p4/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_rom/esp32p4/include/esp32p4 -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_rom/esp32p4 -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_common/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_system/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_system/port/soc -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_system/port/include/riscv -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_system/port/include/private -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/riscv/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_timer/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/include/apps -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/include/apps/sntp -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/lwip/src/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/port/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/port/freertos/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/port/esp32xx/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/port/esp32xx/include/arch -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/port/esp32xx/include/sys -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_partition/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/spi_flash/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/port/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/mbedtls/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/mbedtls/library -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/esp_crt_bundle/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/mbedtls/3rdparty/everest/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/mbedtls/3rdparty/p256-m -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/mbedtls/3rdparty/p256-m/p256-m @"D:/Work_Space/ESP_IDF/ESP32-P4/ESP32-P4_Coffee/build/toolchain/cxxflags" -fdiagnostics-color=always -ffunction-sections -fdata-sections -Wall -Werror=all -Wno-error=unused-function -Wno-error=unused-variable -Wno-error=unused-but-set-variable -Wno-error=deprecated-declarations -Wextra -Wno-error=extra -Wno-unused-parameter -Wno-sign-compare -Wno-enum-conversion -gdwarf-4 -ggdb -O2 -fmacro-prefix-map=D:/Work_Space/ESP_IDF/ESP32-P4/ESP32-P4_Coffee=. -fmacro-prefix-map=D:/Espressif/frameworks/esp-idf-v5.5.4=/IDF -fstrict-volatile-bitfields -fno-jump-tables -fno-tree-switch-conversion -std=gnu++2b -fexceptions -fuse-cxa-atexit -MD -MT esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_item_hash_list.cpp.obj -MF esp-idf\nvs_flash\CMakeFiles\__idf_nvs_flash.dir\src\nvs_item_hash_list.cpp.obj.d -o esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_item_hash_list.cpp.obj -c D:/Espressif/frameworks/esp-idf-v5.5.4/components/nvs_flash/src/nvs_item_hash_list.cpp
+
+[148/1719] Building CXX object esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_pagemanager.cpp.obj
+
+FAILED: esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_pagemanager.cpp.obj 
+
+ccache D:\Espressif\tools\riscv32-esp-elf\esp-14.2.0_20260121\riscv32-esp-elf\bin\riscv32-esp-elf-g++.exe -DESP_PLATFORM -DIDF_VER=\"v5.5.4\" -DMBEDTLS_CONFIG_FILE=\"mbedtls/esp_config.h\" -DSOC_MMU_PAGE_SIZE=CONFIG_MMU_PAGE_SIZE -DSOC_XTAL_FREQ_MHZ=CONFIG_XTAL_FREQ -D_GLIBCXX_HAVE_POSIX_SEMAPHORE -D_GLIBCXX_USE_POSIX_SEMAPHORE -D_GNU_SOURCE -D_POSIX_READER_WRITER_LOCKS -ID:/Work_Space/ESP_IDF/ESP32-P4/ESP32-P4_Coffee/build/config -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/nvs_flash/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/nvs_flash/private_include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/newlib/platform_include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/config/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/config/include/freertos -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/config/riscv/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/FreeRTOS-Kernel/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/FreeRTOS-Kernel/portable/riscv/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/FreeRTOS-Kernel/portable/riscv/include/freertos -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/esp_additions/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/include/soc -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/include/soc/esp32p4 -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/dma/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/ldo/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/debug_probe/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/mspi_timing_tuning/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/mspi_timing_tuning/tuning_scheme_impl/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/power_supply/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/port/esp32p4/. -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/port/esp32p4/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/port/esp32p4/private_include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/mspi_timing_tuning/port/esp32p4/. -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/heap/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/heap/tlsf -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/log/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/soc/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/soc/esp32p4 -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/soc/esp32p4/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/soc/esp32p4/register/hw_ver1 -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/hal/platform_port/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/hal/esp32p4/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/hal/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_rom/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_rom/esp32p4/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_rom/esp32p4/include/esp32p4 -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_rom/esp32p4 -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_common/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_system/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_system/port/soc -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_system/port/include/riscv -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_system/port/include/private -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/riscv/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_timer/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/include/apps -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/include/apps/sntp -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/lwip/src/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/port/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/port/freertos/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/port/esp32xx/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/port/esp32xx/include/arch -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/port/esp32xx/include/sys -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_partition/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/spi_flash/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/port/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/mbedtls/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/mbedtls/library -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/esp_crt_bundle/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/mbedtls/3rdparty/everest/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/mbedtls/3rdparty/p256-m -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/mbedtls/3rdparty/p256-m/p256-m @"D:/Work_Space/ESP_IDF/ESP32-P4/ESP32-P4_Coffee/build/toolchain/cxxflags" -fdiagnostics-color=always -ffunction-sections -fdata-sections -Wall -Werror=all -Wno-error=unused-function -Wno-error=unused-variable -Wno-error=unused-but-set-variable -Wno-error=deprecated-declarations -Wextra -Wno-error=extra -Wno-unused-parameter -Wno-sign-compare -Wno-enum-conversion -gdwarf-4 -ggdb -O2 -fmacro-prefix-map=D:/Work_Space/ESP_IDF/ESP32-P4/ESP32-P4_Coffee=. -fmacro-prefix-map=D:/Espressif/frameworks/esp-idf-v5.5.4=/IDF -fstrict-volatile-bitfields -fno-jump-tables -fno-tree-switch-conversion -std=gnu++2b -fexceptions -fuse-cxa-atexit -MD -MT esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_pagemanager.cpp.obj -MF esp-idf\nvs_flash\CMakeFiles\__idf_nvs_flash.dir\src\nvs_pagemanager.cpp.obj.d -o esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_pagemanager.cpp.obj -c D:/Espressif/frameworks/esp-idf-v5.5.4/components/nvs_flash/src/nvs_pagemanager.cpp
+
+[149/1719] Building CXX object esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_handle_simple.cpp.obj
+
+FAILED: esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_handle_simple.cpp.obj 
+
+ccache D:\Espressif\tools\riscv32-esp-elf\esp-14.2.0_20260121\riscv32-esp-elf\bin\riscv32-esp-elf-g++.exe -DESP_PLATFORM -DIDF_VER=\"v5.5.4\" -DMBEDTLS_CONFIG_FILE=\"mbedtls/esp_config.h\" -DSOC_MMU_PAGE_SIZE=CONFIG_MMU_PAGE_SIZE -DSOC_XTAL_FREQ_MHZ=CONFIG_XTAL_FREQ -D_GLIBCXX_HAVE_POSIX_SEMAPHORE -D_GLIBCXX_USE_POSIX_SEMAPHORE -D_GNU_SOURCE -D_POSIX_READER_WRITER_LOCKS -ID:/Work_Space/ESP_IDF/ESP32-P4/ESP32-P4_Coffee/build/config -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/nvs_flash/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/nvs_flash/private_include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/newlib/platform_include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/config/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/config/include/freertos -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/config/riscv/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/FreeRTOS-Kernel/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/FreeRTOS-Kernel/portable/riscv/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/FreeRTOS-Kernel/portable/riscv/include/freertos -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/esp_additions/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/include/soc -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/include/soc/esp32p4 -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/dma/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/ldo/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/debug_probe/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/mspi_timing_tuning/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/mspi_timing_tuning/tuning_scheme_impl/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/power_supply/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/port/esp32p4/. -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/port/esp32p4/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/port/esp32p4/private_include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/mspi_timing_tuning/port/esp32p4/. -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/heap/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/heap/tlsf -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/log/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/soc/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/soc/esp32p4 -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/soc/esp32p4/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/soc/esp32p4/register/hw_ver1 -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/hal/platform_port/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/hal/esp32p4/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/hal/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_rom/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_rom/esp32p4/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_rom/esp32p4/include/esp32p4 -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_rom/esp32p4 -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_common/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_system/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_system/port/soc -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_system/port/include/riscv -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_system/port/include/private -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/riscv/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_timer/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/include/apps -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/include/apps/sntp -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/lwip/src/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/port/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/port/freertos/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/port/esp32xx/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/port/esp32xx/include/arch -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/port/esp32xx/include/sys -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_partition/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/spi_flash/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/port/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/mbedtls/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/mbedtls/library -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/esp_crt_bundle/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/mbedtls/3rdparty/everest/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/mbedtls/3rdparty/p256-m -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/mbedtls/3rdparty/p256-m/p256-m @"D:/Work_Space/ESP_IDF/ESP32-P4/ESP32-P4_Coffee/build/toolchain/cxxflags" -fdiagnostics-color=always -ffunction-sections -fdata-sections -Wall -Werror=all -Wno-error=unused-function -Wno-error=unused-variable -Wno-error=unused-but-set-variable -Wno-error=deprecated-declarations -Wextra -Wno-error=extra -Wno-unused-parameter -Wno-sign-compare -Wno-enum-conversion -gdwarf-4 -ggdb -O2 -fmacro-prefix-map=D:/Work_Space/ESP_IDF/ESP32-P4/ESP32-P4_Coffee=. -fmacro-prefix-map=D:/Espressif/frameworks/esp-idf-v5.5.4=/IDF -fstrict-volatile-bitfields -fno-jump-tables -fno-tree-switch-conversion -std=gnu++2b -fexceptions -fuse-cxa-atexit -MD -MT esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_handle_simple.cpp.obj -MF esp-idf\nvs_flash\CMakeFiles\__idf_nvs_flash.dir\src\nvs_handle_simple.cpp.obj.d -o esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_handle_simple.cpp.obj -c D:/Espressif/frameworks/esp-idf-v5.5.4/components/nvs_flash/src/nvs_handle_simple.cpp
+
+[150/1719] Building CXX object esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_page.cpp.obj
+
+FAILED: esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_page.cpp.obj 
+
+ccache D:\Espressif\tools\riscv32-esp-elf\esp-14.2.0_20260121\riscv32-esp-elf\bin\riscv32-esp-elf-g++.exe -DESP_PLATFORM -DIDF_VER=\"v5.5.4\" -DMBEDTLS_CONFIG_FILE=\"mbedtls/esp_config.h\" -DSOC_MMU_PAGE_SIZE=CONFIG_MMU_PAGE_SIZE -DSOC_XTAL_FREQ_MHZ=CONFIG_XTAL_FREQ -D_GLIBCXX_HAVE_POSIX_SEMAPHORE -D_GLIBCXX_USE_POSIX_SEMAPHORE -D_GNU_SOURCE -D_POSIX_READER_WRITER_LOCKS -ID:/Work_Space/ESP_IDF/ESP32-P4/ESP32-P4_Coffee/build/config -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/nvs_flash/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/nvs_flash/private_include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/newlib/platform_include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/config/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/config/include/freertos -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/config/riscv/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/FreeRTOS-Kernel/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/FreeRTOS-Kernel/portable/riscv/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/FreeRTOS-Kernel/portable/riscv/include/freertos -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/esp_additions/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/include/soc -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/include/soc/esp32p4 -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/dma/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/ldo/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/debug_probe/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/mspi_timing_tuning/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/mspi_timing_tuning/tuning_scheme_impl/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/power_supply/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/port/esp32p4/. -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/port/esp32p4/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/port/esp32p4/private_include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/mspi_timing_tuning/port/esp32p4/. -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/heap/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/heap/tlsf -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/log/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/soc/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/soc/esp32p4 -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/soc/esp32p4/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/soc/esp32p4/register/hw_ver1 -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/hal/platform_port/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/hal/esp32p4/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/hal/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_rom/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_rom/esp32p4/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_rom/esp32p4/include/esp32p4 -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_rom/esp32p4 -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_common/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_system/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_system/port/soc -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_system/port/include/riscv -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_system/port/include/private -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/riscv/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_timer/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/include/apps -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/include/apps/sntp -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/lwip/src/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/port/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/port/freertos/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/port/esp32xx/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/port/esp32xx/include/arch -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/port/esp32xx/include/sys -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_partition/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/spi_flash/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/port/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/mbedtls/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/mbedtls/library -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/esp_crt_bundle/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/mbedtls/3rdparty/everest/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/mbedtls/3rdparty/p256-m -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/mbedtls/3rdparty/p256-m/p256-m @"D:/Work_Space/ESP_IDF/ESP32-P4/ESP32-P4_Coffee/build/toolchain/cxxflags" -fdiagnostics-color=always -ffunction-sections -fdata-sections -Wall -Werror=all -Wno-error=unused-function -Wno-error=unused-variable -Wno-error=unused-but-set-variable -Wno-error=deprecated-declarations -Wextra -Wno-error=extra -Wno-unused-parameter -Wno-sign-compare -Wno-enum-conversion -gdwarf-4 -ggdb -O2 -fmacro-prefix-map=D:/Work_Space/ESP_IDF/ESP32-P4/ESP32-P4_Coffee=. -fmacro-prefix-map=D:/Espressif/frameworks/esp-idf-v5.5.4=/IDF -fstrict-volatile-bitfields -fno-jump-tables -fno-tree-switch-conversion -std=gnu++2b -fexceptions -fuse-cxa-atexit -MD -MT esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_page.cpp.obj -MF esp-idf\nvs_flash\CMakeFiles\__idf_nvs_flash.dir\src\nvs_page.cpp.obj.d -o esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_page.cpp.obj -c D:/Espressif/frameworks/esp-idf-v5.5.4/components/nvs_flash/src/nvs_page.cpp
+
+[151/1719] Building CXX object esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_storage.cpp.obj
+
+FAILED: esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_storage.cpp.obj 
+
+ccache D:\Espressif\tools\riscv32-esp-elf\esp-14.2.0_20260121\riscv32-esp-elf\bin\riscv32-esp-elf-g++.exe -DESP_PLATFORM -DIDF_VER=\"v5.5.4\" -DMBEDTLS_CONFIG_FILE=\"mbedtls/esp_config.h\" -DSOC_MMU_PAGE_SIZE=CONFIG_MMU_PAGE_SIZE -DSOC_XTAL_FREQ_MHZ=CONFIG_XTAL_FREQ -D_GLIBCXX_HAVE_POSIX_SEMAPHORE -D_GLIBCXX_USE_POSIX_SEMAPHORE -D_GNU_SOURCE -D_POSIX_READER_WRITER_LOCKS -ID:/Work_Space/ESP_IDF/ESP32-P4/ESP32-P4_Coffee/build/config -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/nvs_flash/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/nvs_flash/private_include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/newlib/platform_include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/config/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/config/include/freertos -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/config/riscv/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/FreeRTOS-Kernel/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/FreeRTOS-Kernel/portable/riscv/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/FreeRTOS-Kernel/portable/riscv/include/freertos -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/esp_additions/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/include/soc -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/include/soc/esp32p4 -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/dma/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/ldo/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/debug_probe/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/mspi_timing_tuning/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/mspi_timing_tuning/tuning_scheme_impl/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/power_supply/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/port/esp32p4/. -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/port/esp32p4/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/port/esp32p4/private_include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/mspi_timing_tuning/port/esp32p4/. -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/heap/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/heap/tlsf -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/log/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/soc/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/soc/esp32p4 -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/soc/esp32p4/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/soc/esp32p4/register/hw_ver1 -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/hal/platform_port/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/hal/esp32p4/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/hal/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_rom/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_rom/esp32p4/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_rom/esp32p4/include/esp32p4 -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_rom/esp32p4 -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_common/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_system/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_system/port/soc -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_system/port/include/riscv -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_system/port/include/private -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/riscv/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_timer/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/include/apps -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/include/apps/sntp -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/lwip/src/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/port/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/port/freertos/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/port/esp32xx/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/port/esp32xx/include/arch -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/port/esp32xx/include/sys -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_partition/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/spi_flash/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/port/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/mbedtls/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/mbedtls/library -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/esp_crt_bundle/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/mbedtls/3rdparty/everest/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/mbedtls/3rdparty/p256-m -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/mbedtls/3rdparty/p256-m/p256-m @"D:/Work_Space/ESP_IDF/ESP32-P4/ESP32-P4_Coffee/build/toolchain/cxxflags" -fdiagnostics-color=always -ffunction-sections -fdata-sections -Wall -Werror=all -Wno-error=unused-function -Wno-error=unused-variable -Wno-error=unused-but-set-variable -Wno-error=deprecated-declarations -Wextra -Wno-error=extra -Wno-unused-parameter -Wno-sign-compare -Wno-enum-conversion -gdwarf-4 -ggdb -O2 -fmacro-prefix-map=D:/Work_Space/ESP_IDF/ESP32-P4/ESP32-P4_Coffee=. -fmacro-prefix-map=D:/Espressif/frameworks/esp-idf-v5.5.4=/IDF -fstrict-volatile-bitfields -fno-jump-tables -fno-tree-switch-conversion -std=gnu++2b -fexceptions -fuse-cxa-atexit -MD -MT esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_storage.cpp.obj -MF esp-idf\nvs_flash\CMakeFiles\__idf_nvs_flash.dir\src\nvs_storage.cpp.obj.d -o esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_storage.cpp.obj -c D:/Espressif/frameworks/esp-idf-v5.5.4/components/nvs_flash/src/nvs_storage.cpp
+
+[152/1719] Building CXX object esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_cxx_api.cpp.obj
+
+FAILED: esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_cxx_api.cpp.obj 
+
+ccache D:\Espressif\tools\riscv32-esp-elf\esp-14.2.0_20260121\riscv32-esp-elf\bin\riscv32-esp-elf-g++.exe -DESP_PLATFORM -DIDF_VER=\"v5.5.4\" -DMBEDTLS_CONFIG_FILE=\"mbedtls/esp_config.h\" -DSOC_MMU_PAGE_SIZE=CONFIG_MMU_PAGE_SIZE -DSOC_XTAL_FREQ_MHZ=CONFIG_XTAL_FREQ -D_GLIBCXX_HAVE_POSIX_SEMAPHORE -D_GLIBCXX_USE_POSIX_SEMAPHORE -D_GNU_SOURCE -D_POSIX_READER_WRITER_LOCKS -ID:/Work_Space/ESP_IDF/ESP32-P4/ESP32-P4_Coffee/build/config -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/nvs_flash/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/nvs_flash/private_include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/newlib/platform_include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/config/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/config/include/freertos -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/config/riscv/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/FreeRTOS-Kernel/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/FreeRTOS-Kernel/portable/riscv/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/FreeRTOS-Kernel/portable/riscv/include/freertos -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/esp_additions/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/include/soc -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/include/soc/esp32p4 -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/dma/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/ldo/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/debug_probe/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/mspi_timing_tuning/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/mspi_timing_tuning/tuning_scheme_impl/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/power_supply/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/port/esp32p4/. -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/port/esp32p4/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/port/esp32p4/private_include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/mspi_timing_tuning/port/esp32p4/. -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/heap/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/heap/tlsf -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/log/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/soc/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/soc/esp32p4 -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/soc/esp32p4/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/soc/esp32p4/register/hw_ver1 -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/hal/platform_port/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/hal/esp32p4/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/hal/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_rom/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_rom/esp32p4/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_rom/esp32p4/include/esp32p4 -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_rom/esp32p4 -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_common/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_system/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_system/port/soc -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_system/port/include/riscv -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_system/port/include/private -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/riscv/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_timer/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/include/apps -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/include/apps/sntp -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/lwip/src/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/port/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/port/freertos/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/port/esp32xx/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/port/esp32xx/include/arch -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/port/esp32xx/include/sys -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_partition/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/spi_flash/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/port/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/mbedtls/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/mbedtls/library -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/esp_crt_bundle/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/mbedtls/3rdparty/everest/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/mbedtls/3rdparty/p256-m -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/mbedtls/3rdparty/p256-m/p256-m @"D:/Work_Space/ESP_IDF/ESP32-P4/ESP32-P4_Coffee/build/toolchain/cxxflags" -fdiagnostics-color=always -ffunction-sections -fdata-sections -Wall -Werror=all -Wno-error=unused-function -Wno-error=unused-variable -Wno-error=unused-but-set-variable -Wno-error=deprecated-declarations -Wextra -Wno-error=extra -Wno-unused-parameter -Wno-sign-compare -Wno-enum-conversion -gdwarf-4 -ggdb -O2 -fmacro-prefix-map=D:/Work_Space/ESP_IDF/ESP32-P4/ESP32-P4_Coffee=. -fmacro-prefix-map=D:/Espressif/frameworks/esp-idf-v5.5.4=/IDF -fstrict-volatile-bitfields -fno-jump-tables -fno-tree-switch-conversion -std=gnu++2b -fexceptions -fuse-cxa-atexit -MD -MT esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_cxx_api.cpp.obj -MF esp-idf\nvs_flash\CMakeFiles\__idf_nvs_flash.dir\src\nvs_cxx_api.cpp.obj.d -o esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_cxx_api.cpp.obj -c D:/Espressif/frameworks/esp-idf-v5.5.4/components/nvs_flash/src/nvs_cxx_api.cpp
+
+[153/1719] Building CXX object esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_handle_locked.cpp.obj
+
+FAILED: esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_handle_locked.cpp.obj 
+
+ccache D:\Espressif\tools\riscv32-esp-elf\esp-14.2.0_20260121\riscv32-esp-elf\bin\riscv32-esp-elf-g++.exe -DESP_PLATFORM -DIDF_VER=\"v5.5.4\" -DMBEDTLS_CONFIG_FILE=\"mbedtls/esp_config.h\" -DSOC_MMU_PAGE_SIZE=CONFIG_MMU_PAGE_SIZE -DSOC_XTAL_FREQ_MHZ=CONFIG_XTAL_FREQ -D_GLIBCXX_HAVE_POSIX_SEMAPHORE -D_GLIBCXX_USE_POSIX_SEMAPHORE -D_GNU_SOURCE -D_POSIX_READER_WRITER_LOCKS -ID:/Work_Space/ESP_IDF/ESP32-P4/ESP32-P4_Coffee/build/config -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/nvs_flash/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/nvs_flash/private_include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/newlib/platform_include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/config/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/config/include/freertos -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/config/riscv/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/FreeRTOS-Kernel/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/FreeRTOS-Kernel/portable/riscv/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/FreeRTOS-Kernel/portable/riscv/include/freertos -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/esp_additions/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/include/soc -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/include/soc/esp32p4 -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/dma/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/ldo/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/debug_probe/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/mspi_timing_tuning/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/mspi_timing_tuning/tuning_scheme_impl/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/power_supply/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/port/esp32p4/. -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/port/esp32p4/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/port/esp32p4/private_include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_hw_support/mspi_timing_tuning/port/esp32p4/. -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/heap/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/heap/tlsf -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/log/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/soc/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/soc/esp32p4 -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/soc/esp32p4/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/soc/esp32p4/register/hw_ver1 -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/hal/platform_port/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/hal/esp32p4/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/hal/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_rom/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_rom/esp32p4/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_rom/esp32p4/include/esp32p4 -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_rom/esp32p4 -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_common/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_system/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_system/port/soc -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_system/port/include/riscv -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_system/port/include/private -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/riscv/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_timer/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/include/apps -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/include/apps/sntp -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/lwip/src/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/port/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/port/freertos/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/port/esp32xx/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/port/esp32xx/include/arch -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/lwip/port/esp32xx/include/sys -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_partition/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/spi_flash/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/port/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/mbedtls/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/mbedtls/library -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/esp_crt_bundle/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/mbedtls/3rdparty/everest/include -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/mbedtls/3rdparty/p256-m -ID:/Espressif/frameworks/esp-idf-v5.5.4/components/mbedtls/mbedtls/3rdparty/p256-m/p256-m @"D:/Work_Space/ESP_IDF/ESP32-P4/ESP32-P4_Coffee/build/toolchain/cxxflags" -fdiagnostics-color=always -ffunction-sections -fdata-sections -Wall -Werror=all -Wno-error=unused-function -Wno-error=unused-variable -Wno-error=unused-but-set-variable -Wno-error=deprecated-declarations -Wextra -Wno-error=extra -Wno-unused-parameter -Wno-sign-compare -Wno-enum-conversion -gdwarf-4 -ggdb -O2 -fmacro-prefix-map=D:/Work_Space/ESP_IDF/ESP32-P4/ESP32-P4_Coffee=. -fmacro-prefix-map=D:/Espressif/frameworks/esp-idf-v5.5.4=/IDF -fstrict-volatile-bitfields -fno-jump-tables -fno-tree-switch-conversion -std=gnu++2b -fexceptions -fuse-cxa-atexit -MD -MT esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_handle_locked.cpp.obj -MF esp-idf\nvs_flash\CMakeFiles\__idf_nvs_flash.dir\src\nvs_handle_locked.cpp.obj.d -o esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_handle_locked.cpp.obj -c D:/Espressif/frameworks/esp-idf-v5.5.4/components/nvs_flash/src/nvs_handle_locked.cpp
+
+[154/1719] Building CXX object esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_api.cpp.obj
+
+FAILED: esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_api.cpp.obj 
+

@@ -1,0 +1,13 @@
+dependencies:
+  idf: ">=5.4"
+  espressif/esp_video: "^2.3.0"
+  # The ESP32-P4 has no radio: esp_wifi_remote forwards the esp_wifi API over
+  # SDIO to the ESP32-C6 inside the module, and esp_hosted is the transport.
+  espressif/esp_wifi_remote:
+    version: "*"
+    rules:
+      - if: "target == esp32p4"
+  espressif/esp_hosted:
+    version: "*"
+    rules:
+      - if: "target == esp32p4"

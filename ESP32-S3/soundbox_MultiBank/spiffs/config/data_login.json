@@ -1,0 +1,21 @@
+{
+    "ssid": "",
+    "password": "",
+    "deviceName": "",
+    "deviceID": "",
+    "token": "",
+    "appName": "",
+    "AE_ID": "",
+    "resetFactory": 0,
+    "ri_platform": "",
+    "ri_application": "",
+    "ipIoTStatic": "",
+    "networkMode": "1",
+    "Model": "",
+    "ModelDevice": "",
+    "brandName": "default",
+    "voiceVersion": "default",
+    "volume": 4,
+    "voiceRegion": "north",
+    "end": "save"
+}

@@ -1,0 +1,11 @@
+# Build output
+build/
+
+# ESP-IDF managed components (tự tải lại từ dependencies.lock khi build)
+managed_components/
+
+# sdkconfig backup
+sdkconfig.old
+
+# VSCode / Eclipse project files (tuỳ máy dev)
+.vscode/
